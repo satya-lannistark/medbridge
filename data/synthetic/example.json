@@ -1,0 +1,4 @@
+{
+  "message": "MSH|^~\\&|SIM|||SIM|||ORU^R01|S1|P|2.5\nPID|1||SIM-001\nOBX|1|NM|SIM-LAB^Fictional marker||12.3|unit|||||F\nOBX|2|ST|SIM-NOTE^Fictional note||complete||||||F\nOBX|3|NM|SIM-ERR||not-number|unit|||||F",
+  "use_local_model": false
+}
